@@ -31,7 +31,7 @@ El proyecto integra datos personales provenientes de distintas plataformas digit
 
 - Apple Health → actividad física y movilidad diaria  
 - Spotify → consumo musical  
-- Podcasts → consumo de contenido hablado  
+- Spotify (podcasts) → consumo de contenido hablado  
 - Netflix → comportamiento audiovisual  
 - Mercado Libre → comportamiento de compras online  
 

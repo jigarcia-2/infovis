@@ -20,7 +20,7 @@ PIPELINE_STEPS = [
     "scripts/05_integration/aggregate_netflix_daily.py",
     "scripts/05_integration/aggregate_ml_daily.py",
     "scripts/05_integration/merge_all_datasets.py",
-    "scripts/06_visualization.py/create_behavior_daily_viz.py",
+    "scripts/06_visualization/create_behavior_daily_viz.py",
 ]
 
 
@@ -54,4 +54,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()

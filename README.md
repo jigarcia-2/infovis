@@ -1,32 +1,59 @@
-# Infovis - Visualización de Datos — Exploraciones y Proyecto Personal
+# ¿Qué dicen mis datos sobre mí? — Proyecto de visualización de datos personales
 
-Repositorio desarrollado en el marco de la **Maestría en Ciencia de Datos**,  
-materia **Visualización de Datos** (Prof. Ariel Aizemberg).
+Repositorio de la materia **Visualización de Datos** (Prof. Ariel Aizemberg), Maestría en Ciencia de Datos, ITBA.
 
-Contiene:
+Reúne dos cosas:
 
-- exploraciones en herramientas de visualización  
-- desarrollo de un proyecto personal de integración de datos digitales  
-- pipeline reproducible de procesamiento y generación de datasets visuales
-
-Herramientas exploradas:
-
-RAWGraphs · Flourish · DataWrapper 
+1. **Proyecto principal:** un año de mis propios datos digitales (2025), integrados en un pipeline reproducible y contados en cuatro visualizaciones.
+2. **Exploraciones:** ejercicios del curso con distintas herramientas de visualización.
 
 ---
 
-## Visualización online de herramientas exploradas
+## Proyecto principal: un año de rutina, movilidad y consumo digital
 
-👉 https://jigarcia-2.github.io/infovis/
+👉 **Ver el proyecto online:** https://jigarcia-2.github.io/infovis/visualizacion_datos_personales/
+
+Integré rastros digitales cotidianos de **Apple Health, Spotify (música y podcasts), Netflix y Mercado Libre** para explorar patrones de rutina, movilidad y consumo a lo largo de 2025. Todos los datos se agregan a nivel diario.
+
+**En pocas palabras:**
+
+- Vi Netflix 257 de los 365 días del año; el thriller fue el género más frecuente.
+- El fin de semana concentra el consumo digital, y los días hábiles, las compras online.
+- La música y Netflix casi no se relacionan: la tendencia negativa es débil y no alcanza para predecir.
+
+**Pipeline:** ingestión → procesamiento → selección → feature engineering → integración → visualización.
+
+El enfoque es **exploratorio, narrativo y reproducible**.
+
+### Visualizaciones
+
+| # | Herramienta | Tipo | Pregunta |
+|---|---|---|---|
+| 1 | Tableau | Bubble heatmap | ¿Qué géneros de Netflix dominaron cada día de mi semana? |
+| 2 | Flourish | Line chart | ¿Cómo se relacionan mi movilidad y mi consumo digital a lo largo del año? |
+| 3 | RAWGraphs | Parallel coordinates | ¿Qué días combinan más compras, más música y más Netflix? |
+| 4 | Datawrapper | Scatter plot | ¿Cuando aumenta el consumo de música, disminuye el de Netflix? |
+
+### Privacidad
+
+Los datos originales no se publican porque contienen información personal. El repositorio incluye el pipeline reproducible, los datasets agregados y las visualizaciones finales.
+
+---
+
+## Exploraciones
+
+👉 **Ver online:** https://jigarcia-2.github.io/infovis/
+
+Ejercicios realizados con **RAWGraphs** (horizon chart), **Flourish** y **Datawrapper** (range bars) durante el curso.
 
 ---
 
 ## Estructura del repositorio
+
 ```text
-.
-INFOVIS/
+infovis/
 │
-├── index.html
+├── index.html                      # página de exploraciones
 ├── README.md
 │
 ├── exploraciones/
@@ -36,17 +63,11 @@ INFOVIS/
 │
 └── visualizacion_datos_personales/
     │
-    ├── .gitignore
-    ├── index.html
+    ├── index.html                  # página del proyecto principal
     │
     ├── data/
-    │   ├── README.md 
-    │   ├── raw/
-    │   ├── processed/
-    │   ├── selected/
-    │   ├── normalized/
-    │   ├── aggregated/
-    │   └── final/
+    │   ├── README.md               # detalle del pipeline y de las variables
+    │   └── final/                  # dataset integrado (agregado por día)
     │
     ├── scripts/
     │   ├── 01_ingestion/
@@ -54,70 +75,16 @@ INFOVIS/
     │   ├── 03_selection/
     │   ├── 04_feature_engineering/
     │   ├── 05_integration/
-    │   ├── 06_visualization.py
+    │   ├── 06_visualization/
     │   ├── utils_checks/
-    │   └── run_pipeline.py
+    │   └── run_pipeline.py         # corre todo el pipeline
     │
     └── visualizations/
-        ├── charts/
-        │   ├── datawrapper.html
-        │   ├── flourish.html
-        │   ├── rawgraphs_parallel.html
-        │   ├── Parallel_coordinates_plot.svg
-        │   ├── tableau1.html
-        │   └── tableau1.twb
-        │
-        └── derived_data/
-            ├── derived_data_script.R
-            ├── viz1_flourish_normalized.csv
-            ├── viz1_flourish_normalized.xlsx
-            ├── viz2_datawrapper_scatter.csv
-            ├── viz2_datawrapper_scatter.xlsx
-            ├── viz3_rawgraphs_parallel.csv
-            ├── viz3_rawgraphs_parallel.xlsx
-            ├── viz4_tableau_topic_heatmap.csv
-            └── viz4_tableau_topic_heatmap.xlsx
+        ├── charts/                 # gráficos exportados (Tableau, Flourish, Datawrapper, RAWGraphs)
+        └── derived_data/           # datasets de cada visualización + script en R que los genera
 ```
 
-## Proyecto principal : Comportamiento digital y patrones de rutina diaria
-### ¿Qué dicen mis datos sobre mí?
-
-El proyecto  de visualizacion de datos personales  integra rastros digitales cotidianos  (Apple Health, Spotify, Netflix, Mercado Libre) para explorar patrones de rutina, movilidad y consumo digital a lo largo del 2025.
-
-Pipeline: ingestión → procesamiento → integración → visualización.
-
-El enfoque es **exploratorio, narrativo y reproducible**.
-
----
-## Visualizaciones desarrolladas
-
-| Herramienta | Tipo | Pregunta |
-|---|---|---|
-| Tableau | Bubble Heatmap | ¿Qué géneros de Netflix dominaron cada día de mi semana? |
-| Flourish | Line Chart | ¿Cómo influyó mi movilidad en el consumo digital? |
-| RAWGraphs | Parallel Coordinates | ¿Qué días combinan más compras, más música y más Netflix? |
-| Datawrapper | Scatter Plot | ¿Cuando aumenta la música, disminuye Netflix? |
-
 ---
 
-## Visualización online del proyecto principal
-
-
- 👉 https://jigarcia-2.github.io/infovis/visualizacion_datos_personales/
-
----
-
-## Privacidad
-
-Los datos originales no se publican por contener información personal.
-
-El repositorio incluye:
-
-- pipeline reproducible  
-- datasets agregados  
-- visualizaciones finales  
-
----
-
-**Jimena Taciana García**  
-Médica · Maestría en Ciencia de Datos
+**Jimena Taciana García**
+Médica · Maestría en Ciencia de Datos (ITBA)
